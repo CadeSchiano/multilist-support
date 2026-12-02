@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="How MultiList handles account, wish-list, invitation, reservation, and safety data.">
+  <title>Privacy Policy · MultiList</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="MultiList support home"><span class="brand-mark" aria-hidden="true">✦</span><span>MultiList</span></a><nav aria-label="Main navigation"><a href="index.html">Support</a><a aria-current="page" href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+  <main id="main" class="wrap document">
+    <p class="eyebrow">SIDEFORGEAPPS · MULTILIST</p>
+    <h1>Privacy policy</h1>
+    <p class="document-intro">This policy describes the data used by the MultiList iOS app and this support website. Last updated December 2, 2026.</p>
+    <div class="notice"><strong>In short:</strong> MultiList stores the account and wish-list information needed to run the app. Gift reservations are kept separate from list items so list owners cannot see reservation information.</div>
+    <section><h2>Information the app handles</h2><ul>
+      <li><strong>Account:</strong> email address, authentication information handled by Supabase Auth, an account identifier, a display name, and account timestamps.</li>
+      <li><strong>Wish lists:</strong> list titles, the Christmas occasion, ownership, and creation or update timestamps.</li>
+      <li><strong>Gift ideas:</strong> item names, optional notes, optional product links, and timestamps.</li>
+      <li><strong>Sharing:</strong> invitee email addresses, invitation expiration and acceptance state, membership identifiers, and whether a member may reserve gifts. Invitation tokens are shared in links; the database stores token hashes.</li>
+      <li><strong>Reservations:</strong> the reserved gift, the reserving account identifier, and a timestamp. These are stored separately from gift items.</li>
+      <li><strong>Safety:</strong> content reports, including the reporting account, affected list or gift, reason, and timestamp; and block relationships with timestamps.</li>
+    </ul></section>
+    <section><h2>How information is used</h2><p>We use this information to create accounts, authenticate people, show their own and shared Christmas lists, manage invitations and permissions, prevent duplicate gift reservations, support account deletion, and handle content or safety reports. MultiList uses Supabase for authentication and PostgreSQL database processing.</p></section>
+    <section><h2>Who can see what</h2><p>List owners manage their lists and gifts. People with accepted invitations can view the lists shared with them while their membership is active. Owners can see list members and pending invitation email addresses. Authorized shoppers can see gift availability, including whether they themselves reserved a gift, but cannot see another shopper’s identity. List owners cannot retrieve reservation status, identities, or counts through the app’s database access policies.</p><p>Reports are not shown to list owners through the app. A block removes the affected shared-list membership; an authorized user can view and remove blocks they created.</p></section>
+    <section><h2>Product links and outside services</h2><p>Optional gift links are stored with gift ideas. The app accepts HTTPS URLs from a limited set of supported retailers. Opening a product link takes you to that retailer, where the retailer’s own privacy practices apply. A retailer may redirect you after you leave MultiList. MultiList does not fetch product pages on its servers or collect live prices.</p></section>
+    <section id="deletion"><h2>Deletion and retention</h2><p>You can request deletion inside the app at <strong>Profile → Delete account</strong>. The app’s deletion operation deletes your authentication user and associated profile, owned lists, gifts, memberships, reservations, reports, and block records from the active database through database relationships. Pending invitations addressed to your account email are also deleted. Lists you own will no longer be available to members.</p><p>We have not established a specific retention period for provider backups, security logs, or support correspondence, and deletion from the active database does not establish when those separate copies expire. If you cannot use the in-app control or have a question about a deletion request, contact <a href="mailto:sideforgeapps@gmail.com?subject=MultiList%20privacy">sideforgeapps@gmail.com</a>.</p></section>
+    <section><h2>This support website</h2><p>This static website does not include analytics scripts, advertising, tracking cookies, or forms. If you email us, your message is handled by our email provider. The website is hosted by GitHub Pages, which may process technical request information under GitHub’s own service practices.</p></section>
+    <section><h2>Changes and contact</h2><p>We may update this page as the app and its practices change. The updated date above will show when the page was revised. For privacy questions, email <a href="mailto:sideforgeapps@gmail.com?subject=MultiList%20privacy">sideforgeapps@gmail.com</a>.</p></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>© 2026 SideForgeApps · MultiList</span><nav aria-label="Footer navigation"><a href="index.html">Support</a><a href="terms.html">Terms of use</a><a href="mailto:sideforgeapps@gmail.com">Contact</a></nav></div></footer>
+</body>
+</html>
